@@ -1,0 +1,52 @@
+# oh-claude-devcontainers
+
+# --- mise -------------------------------------------------------------------
+# mise.lock records path+digest references into .mise/locks/ for Python and npm
+# dependency graphs (src/azure-cli, src/cline). Those files are committed and
+# needed by `mise install --locked`. Everything else mise writes there is not.
+**/.mise/*
+!**/.mise/locks/
+**/.mise/locks/*
+!**/.mise/locks/**/
+!**/.mise/locks/**/*.lock
+!**/.mise/locks/**/*.yaml
+!**/.mise/locks/**/*.toml
+!**/.mise/locks/**/package.json
+
+# Local overrides, never committed.
+mise.local.toml
+mise.local.lock
+.mise.local.toml
+.mise.local.lock
+
+# --- scratch and build output from testing installers ----------------------
+# Installers are run against a throwaway PREFIX. Keep that out of the tree.
+/tmp/
+/dc-test/
+*.tar.gz
+*.tgz
+*.zip
+*.deb
+
+# --- editors and OS ---------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.zed/
+
+# --- logs and crash dumps ---------------------------------------------------
+*.log
+core
+core.[0-9]*
+
+# --- secrets ----------------------------------------------------------------
+# Templates and Features must contain no secrets. These guard against accidents.
+.env
+.env.*
+!.env.example
+*.pem
+*.key

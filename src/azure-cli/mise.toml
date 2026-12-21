@@ -1,0 +1,7 @@
+[settings]
+lockfile = true
+
+[tools]
+python = "3.13.9"
+uv = "0.14.0"
+"pypi:azure-cli" = "2.94.1"

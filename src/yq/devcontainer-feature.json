@@ -1,0 +1,17 @@
+{
+  "id": "yq",
+  "version": "0.1.0",
+  "name": "yq (mikefarah, Go)",
+  "description": "yq 4.55.1 (github.com/mikefarah/yq), the YAML/JSON/XML/TOML processor, installed through mise from a lockfile with verified checksums. This is the Go tool, not the Python wrapper of the same name.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["redhat.vscode-yaml"]
+    },
+    "zed": {
+      "extensions": ["yaml"]
+    }
+  }
+}

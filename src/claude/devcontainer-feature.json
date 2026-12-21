@@ -1,0 +1,22 @@
+{
+  "id": "claude",
+  "version": "0.3.0",
+  "name": "Claude Code agent",
+  "description": "Claude Code as an editor agent: claude-agent-acp 0.118.1 (checksum-locked through mise) for Zed, and the Anthropic Claude Code extension for VS Code. Choose the editors with the editors option.",
+  "options": {
+    "editors": {
+      "type": "string",
+      "enum": ["zed", "vscode", "both"],
+      "default": "both",
+      "description": "Which editors to configure: zed registers the ACP agent, vscode installs the extension"
+    }
+  },
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["anthropic.claude-code"]
+    }
+  }
+}

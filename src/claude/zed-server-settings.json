@@ -1,0 +1,9 @@
+{
+  "agent_servers": {
+    "claude-acp": {
+      "type": "custom",
+      "command": "/usr/local/lib/claude-agent-acp/claude-agent-acp",
+      "args": []
+    }
+  }
+}

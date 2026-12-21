@@ -1,0 +1,5 @@
+[settings]
+lockfile = true
+
+[tools]
+helm = "4.3.3"

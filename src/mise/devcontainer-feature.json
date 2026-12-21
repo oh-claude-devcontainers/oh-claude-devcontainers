@@ -1,0 +1,6 @@
+{
+  "id": "mise",
+  "version": "0.1.0",
+  "name": "mise",
+  "description": "mise v2026.12.14 (sha256-checked). Other Features in this collection use it to install tools from a lockfile with verified checksums."
+}

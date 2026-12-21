@@ -1,0 +1,9 @@
+{
+  "id": "argocd",
+  "version": "0.1.0",
+  "name": "Argo CD CLI",
+  "description": "argocd 3.6.7 installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  }
+}

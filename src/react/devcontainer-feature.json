@@ -1,0 +1,14 @@
+{
+  "id": "react",
+  "version": "0.1.0",
+  "name": "React editor support",
+  "description": "Editor extensions for React in VS Code. Zed has no React-specific language extension, only snippet packs, so this adds nothing for Zed. React itself belongs in the project's package.json.",
+  "installsAfter": [
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/node"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": ["dsznajder.es7-react-js-snippets"]
+    }
+  }
+}

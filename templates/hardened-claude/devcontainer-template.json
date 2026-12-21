@@ -1,0 +1,28 @@
+{
+  "id": "hardened-claude",
+  "version": "0.1.0",
+  "name": "Hardened Claude Code sandbox",
+  "description": "Non-root developer user, Claude CLI, hardened run args, git lockdown, managed Claude policy. Add Features on top.",
+  "keywords": [
+    "claude",
+    "sandbox",
+    "security"
+  ],
+  "options": {
+    "model": {
+      "type": "string",
+      "description": "Model id the Claude CLI uses (for example a gateway model name)",
+      "proposals": [
+        "claude-sonnet-5-5",
+        "claude-opus-5-5",
+        "claude-haiku-5-5"
+      ],
+      "default": "claude-sonnet-5-5"
+    },
+    "apiKeyEnv": {
+      "type": "string",
+      "description": "Host environment variable that holds the Anthropic API key. It is passed to the container as ANTHROPIC_API_KEY. Never put a key in the template.",
+      "default": "ANTHROPIC_API_KEY"
+    }
+  }
+}

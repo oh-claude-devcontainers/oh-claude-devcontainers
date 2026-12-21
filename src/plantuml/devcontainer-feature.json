@@ -1,0 +1,22 @@
+{
+  "id": "plantuml",
+  "version": "0.2.0",
+  "name": "PlantUML",
+  "description": "PlantUML 1.2026.10 installed through mise from a lockfile with verified checksums, with a launcher at /usr/local/bin/plantuml. Needs a JDK (the java Feature) and installs Graphviz.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {},
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/java:0": {}
+  },
+  "customizations": {
+    "zed": {
+      "extensions": ["plantuml"]
+    },
+    "vscode": {
+      "extensions": ["jebbs.plantuml"],
+      "settings": {
+        "plantuml.render": "Local",
+        "plantuml.jar": "/usr/local/lib/plantuml/plantuml.jar"
+      }
+    }
+  }
+}

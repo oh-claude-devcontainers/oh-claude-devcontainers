@@ -1,0 +1,11 @@
+{
+  "agent_servers": {
+    "cline-acp": {
+      "type": "custom",
+      "command": "/usr/local/bin/cline",
+      "args": [
+        "--acp"
+      ]
+    }
+  }
+}

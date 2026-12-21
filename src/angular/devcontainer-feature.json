@@ -1,0 +1,17 @@
+{
+  "id": "angular",
+  "version": "0.1.0",
+  "name": "Angular editor support",
+  "description": "Editor extensions for Angular in Zed and VS Code. Adds no image layers; the Angular CLI and framework belong in the project's package.json. Needs node for the language service.",
+  "installsAfter": [
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/node"
+  ],
+  "customizations": {
+    "zed": {
+      "extensions": ["angular"]
+    },
+    "vscode": {
+      "extensions": ["Angular.ng-template"]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+#!/bin/sh
+# Runs draw.io desktop for export. Without a display it runs under Xvfb.
+# --no-sandbox: Chromium's sandbox needs capabilities this container drops (--cap-drop=ALL).
+set -eu
+if [ -n "${DISPLAY:-}" ]; then
+  exec /opt/drawio/drawio --no-sandbox --disable-gpu --disable-update "$@"
+fi
+exec xvfb-run -a /opt/drawio/drawio --no-sandbox --disable-gpu --disable-update "$@"

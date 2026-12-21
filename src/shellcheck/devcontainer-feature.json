@@ -1,0 +1,17 @@
+{
+  "id": "shellcheck",
+  "version": "0.2.0",
+  "name": "shellcheck",
+  "description": "shellcheck 0.12.0, installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["timonwong.shellcheck"],
+      "settings": {
+        "shellcheck.run": "onSave"
+      }
+    }
+  }
+}

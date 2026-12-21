@@ -1,0 +1,55 @@
+{
+  "name": "Hardened Claude sandbox",
+  "build": {
+    "dockerfile": "Containerfile",
+    "context": "."
+  },
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/project,type=bind",
+  "workspaceFolder": "/workspaces/project",
+  "containerUser": "developer",
+  "remoteUser": "developer",
+  "updateRemoteUserUID": true,
+  "userEnvProbe": "none",
+  "privileged": false,
+  "capAdd": [],
+  "runArgs": [
+    "--cap-drop=ALL",
+    "--security-opt=no-new-privileges:true"
+  ],
+  "mounts": [
+    "source=claude-state-${devcontainerId},target=/home/developer/.claude,type=volume"
+  ],
+  "forwardPorts": [],
+  "containerEnv": {
+    "CLAUDE_CONFIG_DIR": "/home/developer/.claude",
+    "ANTHROPIC_API_KEY": "${localEnv:${templateOption:apiKeyEnv}}",
+    "ANTHROPIC_MODEL": "${templateOption:model}",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "${templateOption:model}",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "${templateOption:model}",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "${templateOption:model}",
+    "CLAUDE_CODE_SUBAGENT_MODEL": "${templateOption:model}",
+    "CLAUDE_CODE_DISABLE_EXPERIMENTAL_BETAS": "1",
+    "SSH_AUTH_SOCK": "",
+    "GIT_CONFIG_NOSYSTEM": "1",
+    "GIT_CONFIG_GLOBAL": "/dev/null",
+    "GIT_CONFIG_COUNT": "2",
+    "GIT_CONFIG_KEY_0": "credential.helper",
+    "GIT_CONFIG_VALUE_0": "",
+    "GIT_CONFIG_KEY_1": "safe.directory",
+    "GIT_CONFIG_VALUE_1": "/workspaces/project",
+    "GIT_TERMINAL_PROMPT": "0"
+  },
+  "remoteEnv": {
+    "SSH_AUTH_SOCK": "",
+    "DISPLAY": "",
+    "WAYLAND_DISPLAY": ""
+  },
+  "customizations": {
+    "zed": {
+      "extensions": [
+        "toml",
+        "dockerfile"
+      ]
+    }
+  }
+}

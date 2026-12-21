@@ -1,0 +1,18 @@
+{
+  "id": "kotlin",
+  "version": "0.1.0",
+  "name": "Kotlin",
+  "description": "Kotlin compiler 2.5.0 installed through mise from a lockfile with verified checksums. Needs a JDK (the java Feature).",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {},
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/java:0": {}
+  },
+  "customizations": {
+    "zed": {
+      "extensions": ["kotlin"]
+    },
+    "vscode": {
+      "extensions": ["fwcd.kotlin"]
+    }
+  }
+}

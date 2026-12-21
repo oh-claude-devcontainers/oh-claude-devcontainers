@@ -1,0 +1,26 @@
+name: check
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mise
+        uses: jdx/mise-action@v5.6.2
+        with:
+          version: v2026.12.14
+          install: false
+          cache: false
+      - name: Lockfiles are current
+        run: sh scripts/lock.sh --check
+      - name: Lint installers
+        run: shellcheck -s sh src/*/install.sh src/drawio/drawio src/plantuml/plantuml scripts/lock.sh
+      - name: Feature ids match folders
+        run: |
+          for d in src/*/; do
+            n=$(basename "$d")
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); assert d["id"]==sys.argv[2], (d["id"], sys.argv[2])' "$d/devcontainer-feature.json" "$n"
+          done

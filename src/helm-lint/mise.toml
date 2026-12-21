@@ -1,0 +1,7 @@
+[settings]
+lockfile = true
+
+[tools]
+kubeconform = "0.8.0"
+kube-linter = "0.8.3"
+helm-docs = "1.16.1"

@@ -1,0 +1,14 @@
+{
+  "id": "bun",
+  "version": "0.1.0",
+  "name": "Bun",
+  "description": "Bun 1.5.0 installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["oven.bun-vscode"]
+    }
+  }
+}

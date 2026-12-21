@@ -1,0 +1,14 @@
+{
+  "id": "make",
+  "version": "0.1.0",
+  "name": "Make",
+  "description": "GNU make and Makefile editor support for Zed and VS Code.",
+  "customizations": {
+    "zed": {
+      "extensions": ["make"]
+    },
+    "vscode": {
+      "extensions": ["ms-vscode.makefile-tools"]
+    }
+  }
+}

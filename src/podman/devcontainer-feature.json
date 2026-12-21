@@ -1,0 +1,19 @@
+{
+  "id": "podman",
+  "version": "0.1.0",
+  "name": "Podman (rootless, inside the devcontainer)",
+  "description": "Rootless Podman from the Debian packages (apt-signed), for running and testing containers inside the devcontainer without a Docker daemon. It needs a user namespace, /dev/fuse, an unconfined seccomp profile and SELinux labelling off, all of which loosen the sandbox, so add this Feature only on purpose. No --privileged and no extra capabilities are requested. No Docker-compatible socket is exposed.",
+  "privileged": false,
+  "securityOpt": ["seccomp=unconfined", "label=disable"],
+  "containerEnv": {
+    "CONTAINERS_CONF": "/etc/containers/containers.conf",
+    "BUILDAH_ISOLATION": "chroot"
+  },
+  "mounts": [
+    {
+      "source": "podman-storage-${devcontainerId}",
+      "target": "/home/developer/.local/share/containers",
+      "type": "volume"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "azure-cli",
+  "version": "0.1.0",
+  "name": "Azure CLI",
+  "description": "Azure CLI 2.94.1 installed through mise from a lockfile with verified checksums, with the Python 3.13.9 and uv 0.14.0 it needs.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  }
+}

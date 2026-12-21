@@ -1,0 +1,22 @@
+{
+  "id": "docker-dind",
+  "version": "0.1.0",
+  "name": "Docker daemon inside the devcontainer (privileged)",
+  "description": "Runs a Docker daemon inside the devcontainer, for testing containers. Requires privileged mode, which removes the sandbox's capability and privilege limits. Use only on a machine you trust; the rest of the hardened baseline still applies.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/docker:0": {}
+  },
+  "privileged": true,
+  "init": true,
+  "entrypoint": "/usr/local/share/docker-dind-init.sh",
+  "mounts": [
+    {
+      "source": "docker-dind-${devcontainerId}",
+      "target": "/var/lib/docker",
+      "type": "volume"
+    }
+  ],
+  "containerEnv": {
+    "DOCKER_HOST": "unix:///var/run/docker.sock"
+  }
+}

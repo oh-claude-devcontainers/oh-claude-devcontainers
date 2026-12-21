@@ -1,0 +1,25 @@
+{
+  "id": "lua",
+  "version": "0.1.0",
+  "name": "Lua",
+  "description": "Lua interpreter (5.1, 5.3, 5.4 or 5.5; default 5.4), LuaRocks 3.13.0 (sha256-checked against luarocks.org), lua-language-server 3.19.4 and StyLua 2.7.0. Lua, the language server and StyLua are checksum-locked through mise. Lua builds from source, so the image needs gcc and make.",
+  "options": {
+    "version": {
+      "type": "string",
+      "enum": ["5.1", "5.3", "5.4", "5.5"],
+      "default": "5.4",
+      "description": "Lua release line"
+    }
+  },
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["sumneko.lua", "JohnnyMorganz.stylua"]
+    },
+    "zed": {
+      "extensions": ["lua"]
+    }
+  }
+}

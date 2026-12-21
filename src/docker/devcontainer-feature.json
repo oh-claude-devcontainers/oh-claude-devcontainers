@@ -1,0 +1,12 @@
+{
+  "id": "docker",
+  "version": "0.1.0",
+  "name": "Docker client, buildx and compose",
+  "description": "The Docker CLI, buildx and compose, for talking to a Docker daemon on the host or in another container. Keeps the hardened base: no privileged mode, no capabilities added. To run a daemon inside the devcontainer, add docker-dind, which is privileged and weakens the sandbox.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "containerEnv": {
+    "DOCKER_BUILDKIT": "1"
+  }
+}

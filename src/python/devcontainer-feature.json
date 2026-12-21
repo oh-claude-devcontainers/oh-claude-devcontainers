@@ -1,0 +1,40 @@
+{
+  "id": "python",
+  "version": "0.3.0",
+  "name": "Python",
+  "description": "Python installed through mise, with uv 0.14.0, from a lockfile with verified checksums. Pick the release line with the version option (3.11 to 3.15).",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "zed": {
+      "extensions": [
+        "ruff",
+        "basedpyright"
+      ]
+    },
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "charliermarsh.ruff"
+      ],
+      "settings": {
+        "python.defaultInterpreterPath": "python3"
+      }
+    }
+  },
+  "options": {
+    "version": {
+      "type": "string",
+      "enum": [
+        "3.11",
+        "3.12",
+        "3.13",
+        "3.14",
+        "3.15"
+      ],
+      "default": "3.14",
+      "description": "Python release line (supported releases only)"
+    }
+  }
+}

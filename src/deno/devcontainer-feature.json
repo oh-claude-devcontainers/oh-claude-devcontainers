@@ -1,0 +1,17 @@
+{
+  "id": "deno",
+  "version": "0.1.0",
+  "name": "Deno",
+  "description": "Deno 2.9.9 installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "zed": {
+      "extensions": ["deno"]
+    },
+    "vscode": {
+      "extensions": ["denoland.vscode-deno"]
+    }
+  }
+}

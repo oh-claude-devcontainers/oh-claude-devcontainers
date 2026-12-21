@@ -1,0 +1,6 @@
+[settings]
+lockfile = true
+
+[tools]
+node = "24.24.0"
+"npm:cline" = "3.0.77"

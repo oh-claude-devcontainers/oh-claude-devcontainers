@@ -1,0 +1,9 @@
+{
+  "id": "helm-lint",
+  "version": "0.1.0",
+  "name": "Helm and Kubernetes manifest checks",
+  "description": "Basic Helm and Kubernetes checks: kubeconform 0.8.0 (schema validation), kube-linter 0.8.3 (manifest best practices) and helm-docs 1.16.1 (chart docs). Helm itself is the helm Feature. Installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  }
+}

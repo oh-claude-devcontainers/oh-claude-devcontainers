@@ -1,0 +1,8 @@
+{
+  "name": "devcontainer-composer",
+  "version": "0.1.0",
+  "description": "Composes a devcontainer from the hardened template and published Features. Describes mechanisms only; the Feature set comes from the collection index.",
+  "author": {
+    "name": "oh-claude-devcontainers contributors"
+  }
+}

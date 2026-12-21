@@ -1,0 +1,21 @@
+{
+  "id": "pnpm",
+  "version": "0.3.0",
+  "name": "pnpm",
+  "description": "pnpm installed through mise from a lockfile with verified checksums. Pick the major line with the version option (10, 11 or 12). Does not need node.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "options": {
+    "version": {
+      "type": "string",
+      "enum": [
+        "10",
+        "11",
+        "12"
+      ],
+      "default": "12",
+      "description": "pnpm major line (supported releases only)"
+    }
+  }
+}

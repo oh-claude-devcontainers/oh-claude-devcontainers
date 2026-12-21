@@ -1,0 +1,37 @@
+{
+  "id": "java",
+  "version": "0.2.0",
+  "name": "Java (Temurin, Corretto, Zulu)",
+  "description": "Installs one JDK from Eclipse Temurin, Amazon Corretto or Azul Zulu through mise, from a lockfile with verified checksums.",
+  "options": {
+    "distro": {
+      "type": "string",
+      "enum": ["temurin", "corretto", "zulu"],
+      "default": "temurin",
+      "description": "JDK distribution"
+    },
+    "version": {
+      "type": "string",
+      "enum": ["8", "11", "17", "21", "25"],
+      "default": "25",
+      "description": "JDK major version (all are LTS)"
+    }
+  },
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "containerEnv": {
+    "JAVA_HOME": "/usr/local/java"
+  },
+  "customizations": {
+    "zed": {
+      "extensions": ["java"]
+    },
+    "vscode": {
+      "extensions": ["redhat.java"],
+      "settings": {
+        "java.jdt.ls.java.home": "/usr/local/java"
+      }
+    }
+  }
+}

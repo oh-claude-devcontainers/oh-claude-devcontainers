@@ -1,0 +1,6 @@
+[settings]
+lockfile = true
+
+[tools]
+"github:docker/buildx" = "0.39.1"
+"github:docker/compose" = "5.8.1"

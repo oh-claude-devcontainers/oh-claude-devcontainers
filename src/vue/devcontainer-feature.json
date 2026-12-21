@@ -1,0 +1,17 @@
+{
+  "id": "vue",
+  "version": "0.1.0",
+  "name": "Vue editor support",
+  "description": "Editor extensions for Vue in Zed and VS Code. Adds no image layers; Vue and its tooling belong in the project's package.json. Needs node for the language server.",
+  "installsAfter": [
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/node"
+  ],
+  "customizations": {
+    "zed": {
+      "extensions": ["vue"]
+    },
+    "vscode": {
+      "extensions": ["Vue.volar"]
+    }
+  }
+}

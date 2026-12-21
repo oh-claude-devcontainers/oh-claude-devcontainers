@@ -1,0 +1,14 @@
+{
+  "id": "drawio",
+  "version": "0.2.0",
+  "name": "draw.io desktop",
+  "description": "draw.io desktop 32.8.8, downloaded through mise with a verified checksum and installed with apt, plus a headless export launcher at /usr/local/bin/drawio that runs under Xvfb.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["hediet.vscode-drawio"]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "jq",
+  "version": "0.1.0",
+  "name": "jq",
+  "description": "jq 1.8.2, the command-line JSON processor, installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  }
+}

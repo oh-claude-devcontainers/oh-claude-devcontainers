@@ -1,0 +1,38 @@
+{
+  "id": "cline",
+  "version": "0.3.0",
+  "name": "Cline agent",
+  "description": "Cline CLI 3.0.77 in ACP mode (npm, with node 24.24.0; both locked through mise) for Zed, and the Cline extension for VS Code. Cline state lives in a named volume at /home/developer/.cline. Choose the editors with the editors option.",
+  "options": {
+    "editors": {
+      "type": "string",
+      "enum": [
+        "zed",
+        "vscode",
+        "both"
+      ],
+      "default": "both",
+      "description": "Which editors to configure: zed registers the ACP agent, vscode installs the extension"
+    }
+  },
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "containerEnv": {
+    "CLINE_DIR": "/home/developer/.cline"
+  },
+  "mounts": [
+    {
+      "source": "cline-${devcontainerId}",
+      "target": "/home/developer/.cline",
+      "type": "volume"
+    }
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "saoudrizwan.claude-dev"
+      ]
+    }
+  }
+}

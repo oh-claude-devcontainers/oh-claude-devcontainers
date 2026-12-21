@@ -1,0 +1,9 @@
+[settings]
+lockfile = true
+
+[tools]
+java = [
+  "temurin-8", "temurin-11", "temurin-17", "temurin-21", "temurin-25",
+  "corretto-8", "corretto-11", "corretto-17", "corretto-21", "corretto-25",
+  "zulu-8", "zulu-11", "zulu-17", "zulu-21", "zulu-25",
+]

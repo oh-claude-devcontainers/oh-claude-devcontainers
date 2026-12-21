@@ -1,0 +1,9 @@
+{
+  "id": "aws-cli",
+  "version": "0.1.0",
+  "name": "AWS CLI v2",
+  "description": "AWS CLI 2.44.5 installed through mise from a lockfile with verified checksums. The bundled Python runtime is part of the official release.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  }
+}

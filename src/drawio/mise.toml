@@ -1,0 +1,9 @@
+[settings]
+lockfile = true
+
+[tools."github:jgraph/drawio-desktop"]
+version = "32.8.8"
+
+[tools."github:jgraph/drawio-desktop".platforms]
+linux-x64 = { asset_pattern = "drawio-amd64-*.deb" }
+linux-arm64 = { asset_pattern = "drawio-arm64-*.deb" }

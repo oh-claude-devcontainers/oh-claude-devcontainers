@@ -1,0 +1,25 @@
+{
+  "id": "node",
+  "version": "0.2.0",
+  "name": "Node.js (JavaScript and TypeScript runtime)",
+  "description": "Node.js installed through mise from a lockfile with verified checksums. Pick a supported major line with the version option (22, 24 or 26). Node 20 and 25 are past end of life and are not offered.",
+  "options": {
+    "version": {
+      "type": "string",
+      "enum": ["22", "24", "26"],
+      "default": "26",
+      "description": "Node.js major line (supported releases only)"
+    }
+  },
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "zed": {
+      "extensions": ["biome"]
+    },
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "oh-claude-devcontainers",
+  "description": "Compose Claude Code devcontainers from published Features and a hardened Template.",
+  "owner": {
+    "name": "oh-claude-devcontainers contributors"
+  },
+  "plugins": [
+    {
+      "name": "devcontainer-composer",
+      "source": "./plugins/devcontainer-composer",
+      "description": "Applies the hardened template, picks Features, and merges editor extensions that Zed does not read from Feature metadata."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+[settings]
+lockfile = true
+
+[tools]
+"github:agentclientprotocol/claude-agent-acp" = "0.118.1"

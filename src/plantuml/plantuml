@@ -1,0 +1,5 @@
+#!/bin/sh
+# Runs the PlantUML jar installed next to this launcher's prefix (<prefix>/bin/plantuml -> <prefix>/lib/plantuml/plantuml.jar).
+set -eu
+here=$(cd "$(dirname "$0")" && pwd)
+exec java -Djava.awt.headless=true -jar "$here/../lib/plantuml/plantuml.jar" "$@"

@@ -1,0 +1,9 @@
+{
+  "id": "gcloud",
+  "version": "0.1.0",
+  "name": "Google Cloud CLI",
+  "description": "Google Cloud SDK 596.0.1 installed through mise from a lockfile with verified checksums, linked as gcloud, bq and gsutil.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  }
+}

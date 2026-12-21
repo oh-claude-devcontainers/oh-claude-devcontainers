@@ -1,0 +1,6 @@
+[settings]
+lockfile = true
+
+[tools."github:plantuml/plantuml"]
+version = "1.2026.10"
+asset_pattern = "plantuml-1.2026.10.jar"

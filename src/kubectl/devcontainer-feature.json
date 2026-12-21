@@ -1,0 +1,29 @@
+{
+  "id": "kubectl",
+  "version": "0.3.0",
+  "name": "kubectl",
+  "description": "kubectl installed through mise from a lockfile with verified checksums. Pick the minor line that matches your cluster with the version option (1.35 to 1.38).",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-kubernetes-tools.vscode-kubernetes-tools"
+      ]
+    }
+  },
+  "options": {
+    "version": {
+      "type": "string",
+      "enum": [
+        "1.35",
+        "1.36",
+        "1.37",
+        "1.38"
+      ],
+      "default": "1.38",
+      "description": "kubectl minor line, chosen to match your cluster (supported releases only)"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+# Base image for the hardened Claude sandbox. Features are installed on top by the devcontainer tooling.
+FROM debian:trixie-slim@sha256:353279db7fe205451ab3aaf24621c31ce51c344b72fc8a1e9e8003dc03833747
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ca-certificates curl git make \
+    && rm -rf /var/lib/apt/lists/* \
+    && groupadd --gid 1000 developer \
+    && useradd --uid 1000 --gid developer --create-home --shell /bin/bash developer \
+    && mkdir -p /workspaces/project /home/developer/.claude \
+    && chown -R developer:developer /workspaces /home/developer
+
+ENV PATH=/home/developer/.local/bin:${PATH}
+# Bypass mode is honoured only from user/managed settings, not project settings.
+COPY managed-settings.json /etc/claude-code/managed-settings.json
+# Seeds a new ~/.claude volume so the CLI skips first-run onboarding; existing volumes keep their state.
+COPY --chown=developer:developer claude-state.json /home/developer/.claude/.claude.json
+
+USER developer
+RUN curl -fsSL https://claude.ai/install.sh | bash -s stable
+WORKDIR /workspaces/project
+CMD ["sleep", "infinity"]

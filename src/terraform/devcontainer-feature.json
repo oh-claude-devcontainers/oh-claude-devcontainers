@@ -1,0 +1,17 @@
+{
+  "id": "terraform",
+  "version": "0.1.0",
+  "name": "Terraform and linters",
+  "description": "Terraform 1.17.3, tflint 0.66.0, terraform-docs 0.25.1 and trivy 0.77.0, installed through mise from a lockfile with verified checksums.",
+  "dependsOn": {
+    "ghcr.io/oh-claude-devcontainers/oh-claude-devcontainers/mise:0": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["HashiCorp.terraform"]
+    },
+    "zed": {
+      "extensions": ["terraform"]
+    }
+  }
+}
